@@ -1,27 +1,30 @@
+<img src="https://capsule-render.vercel.app/api?type=waving&color=0:0a0a0a,100:00ff41&height=120&section=header" width="100%"/>
+
 <div align="center">
 
-<img src="./metrics.svg" width="100%" alt="4pexhunter GitHub metrics" />
+[![Typing SVG](https://readme-typing-svg.demolab.com?font=Fira+Code&weight=500&size=22&pause=1200&color=00FF41&center=true&vCenter=true&width=600&lines=Hello,+friend.;I'm+4pexhunter;Web+developer+%7C+Security-minded;Privacy-first.+Built+to+last.)](https://git.io/typing-svg)
 
 </div>
 
-<br/>
+### about
 
-```text
-$ whoami
-4pexhunter // founder, Fang's Workshop
-solo indie game developer and designer, Malang, Indonesia
-status: not for hire
-```
+Web developer from Malang, Indonesia, focused on secure, privacy-first applications. I like clean architecture, encryption done right, and tools that just work. Currently building an anonymous encrypted chat platform.
 
-| Stack | |
-|:---|:---|
-| Engines | Godot, GameMaker, Roblox Studio, Construct 2 (learning) |
-| Languages | GDScript, GML, Luau, C# (learning), Python (next) |
-| Focus | Gameplay systems, enemy AI, server-authoritative multiplayer |
+### projects
 
-| Project | Platform | Focus |
-|:---|:---|:---|
-| Barricaded Suspect | Roblox / Luau | Team deathmatch with a barricading mechanic, R6 avatars |
-| Zombie AI System | Roblox / Luau | Wave-based zombie AI: server-authoritative state machine, pathfinding, combat |
+| Project | What it is |
+|---|---|
+| **Anonymous Chatroom** | Encrypted, no-logs chat built with HTML/JS |
+| **Weeping Angel (Roblox)** | Lua enemy AI system, SCP-173 style |
+| **Macantools** | Web tools with a clean UI (archived) |
 
-Influences: Dennaton Games, Ultra CDG, Edmund McMillan and Nicalis, Toge Productions.
+### stack
+
+![Skills](https://skillicons.dev/icons?i=html,css,js,lua,git,github,nodejs&theme=dark)
+
+### connect
+
+[![Email](https://img.shields.io/badge/4pexhunterdev@gmail.com-0a0a0a?style=for-the-badge&logo=gmail&logoColor=00ff41)](mailto:4pexhunterdev@gmail.com)
+[![Location](https://img.shields.io/badge/Malang,_Indonesia-0a0a0a?style=for-the-badge&logo=googlemaps&logoColor=00ff41)](#)
+
+<img src="https://capsule-render.vercel.app/api?type=waving&color=0:0a0a0a,100:00ff41&height=100&section=footer" width="100%"/>
