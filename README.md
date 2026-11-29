@@ -8,13 +8,13 @@
 
 ---
 
-### 🫧 about
+### $about
 
 Cyber security enthusiast, game developer and newbie web developer from Malang, Indonesia. I like privacy, encryption done right, and building things I can learn from. Currently working on an anonymous encrypted chat platform.
 
 ---
 
-### ☁️ divine terminal
+### $divine 
 
 ```text
 > God said 16 colors is enough.
@@ -26,14 +26,13 @@ Cyber security enthusiast, game developer and newbie web developer from Malang, 
 
 ---
 
-### 🌊 projects
+### $projects
 
 | Project | What it is |
 |---|---|
-| 🔐 **Anonymous Chatroom** | Encrypted, no-logs chat built with HTML/JS |
-| 👾 **Weeping Angel (Roblox)** | Lua enemy AI system, SCP-173 style |
-| 🐯 **Macantools** | Web tools with a clean UI (archived) |
-
+| **Tigris** | Encrypted, no-logs chat built with HTML/JS |
+| **Macantools** | Web tools with a clean UI (archived) |
+| **apexindustries** | Industry Website! built with CSS,HTML |
 ---
 
 ### 💧 stack
