@@ -45,5 +45,6 @@ Cyber security enthusiast, game developer and newbie web developer from Malang, 
 
 [![Email](https://img.shields.io/badge/4pexhunterdev@gmail.com-00c6ff?style=for-the-badge&logo=gmail&logoColor=white)](mailto:4pexhunterdev@gmail.com)
 [![Location](https://img.shields.io/badge/Malang,_Indonesia-0072ff?style=for-the-badge&logo=googlemaps&logoColor=white)](#)
+PS: pls dont dm me at discord for bug reports, mail me.
 
 <img src="https://capsule-render.vercel.app/api?type=waving&color=0:7fdbff,50:0072ff,100:00c6ff&height=100&section=footer" width="100%"/>
