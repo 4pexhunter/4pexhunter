@@ -8,13 +8,13 @@
 
 ---
 
-### $about
+### 🐾about
 
 Cyber security enthusiast, game developer, newbie webdev, and newbie app developer from Malang, Indonesia. I like privacy, encryption done right, and building things I can learn from. Currently working on an anonymous encrypted chat platform.
 
 ---
 
-### $divine 
+### 🐾divine 
 
 ```text
 > God said 16 colors is enough.
@@ -26,7 +26,7 @@ Cyber security enthusiast, game developer, newbie webdev, and newbie app develop
 
 ---
 
-### $projects
+### 🐾projects
 
 | Project | What it is |
 |---|---|
@@ -35,7 +35,7 @@ Cyber security enthusiast, game developer, newbie webdev, and newbie app develop
 | **apexindustries** | Industry Website! built with CSS,HTML |
 ---
 
-### 💧 stack
+### 🐾 stack
 
 ![Skills](https://skillicons.dev/icons?i=html,css,js,lua,git,github,nodejs&theme=light)
 
