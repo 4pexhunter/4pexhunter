@@ -10,7 +10,7 @@
 
 ### $about
 
-Cyber security enthusiast, game developer and newbie web developer from Malang, Indonesia. I like privacy, encryption done right, and building things I can learn from. Currently working on an anonymous encrypted chat platform.
+Cyber security enthusiast, game developer, newbie webdev, and newbie app developer from Malang, Indonesia. I like privacy, encryption done right, and building things I can learn from. Currently working on an anonymous encrypted chat platform.
 
 ---
 
